@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-tema="escuro">
+<!-- 
+  PORTFÓLIO PESSOAL - LUIZ FELIPE
+  Atividade Prática: Fundamentos da Programação Web
+  Requisitos: HTML5, CSS3 puro, JavaScript puro
+  Estrutura: Single Page com navegação por âncoras
+-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Luiz Felipe - Desenvolvedor Front-end e estudante de Engenharia de Software">
+    <meta name="keywords" content="desenvolvedor, frontend, HTML, CSS, JavaScript, portfolio">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="imagens/favicon.ico.png" type="image/x-icon">
+    <title>Luiz Felipe - Desenvolvedor Web</title>
+</head>
+
+<body>
+    <!-- ========== FUNDO ANIMADO ========== -->
+    <div class="fundo-animado"></div>
+    <div class="particulas-simples"></div>
+    
+    <!-- ========== MENU DE NAVEGAÇÃO FIXO ========== -->
+    <nav class="navegacao">
+        <!-- Logo com nome -->
+        <div class="logo">
+            <span>Luiz Felipe</span>
+        </div>
+        
+        <!-- Menu principal de navegação -->
+        <ul class="menu" id="menu-principal">
+            <li><a href="#inicio" class="menu-link">Início</a></li>
+            <li><a href="#sobre" class="menu-link">Sobre</a></li>
+            <li><a href="#formacao" class="menu-link">Formação</a></li>
+            <li><a href="#projetos" class="menu-link">Portfólio</a></li>
+            <li><a href="#contato" class="menu-link">Contato</a></li>
+        </ul>
+
+        <!-- Controles: tema e menu mobile -->
+        <div class="controles-nav">
+            <button class="menu-hamburguer" id="menu-hamburguer" aria-label="Abrir menu de navegação">☰</button>
+        </div>
+    </nav>
+
+    <!-- ========== SEÇÃO INÍCIO ========== -->
+    <section id="inicio" class="cabecalho">
+        <div class="container-inicio">
+            <img src="imagens/imagem de perfil1.jpeg" alt="Foto de perfil de Luiz Felipe - Desenvolvedor" class="foto-perfil">
+            <h1>Luiz Felipe</h1>
+            <p class="cabecalho-sub-titulo">Desenvolvedor Front-end</p>
+            <a href="#projetos" class="cta-button">Ver Meus Projetos</a>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO SOBRE MIM ========== -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2 class="sobre-titulo">Sobre Mim</h2>
+            <div class="sobre-caixa">
+                <div class="sobre-conteudo">
+                    <!-- Informações Pessoais -->
+                    <div class="info-pessoal">
+                        <h3> Informações Pessoais</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>Nome:</strong>
+                                <span>Luiz Felipe Ferreira Souza</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Idade:</strong>
+                                <span>22 anos</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Cidade:</strong>
+                                <span>Uberlândia, MG</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Email:</strong>
+                                <span>felipefssouza88@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Apresentação Pessoal -->
+                    <div class="apresentacao">
+                        <h3> Apresentação</h3>
+                        <p class="sobre-paragrafo">
+                            Olá! Meu nome é Luiz Felipe Ferreira Souza e sou estudante de Engenharia de Software, 
+                            apaixonado por tecnologia e pelo poder que ela tem de transformar ideias em soluções reais. 
+                            Desde cedo, sempre fui curioso sobre como as coisas funcionam e foi essa curiosidade que 
+                            me levou ao mundo da programação. Busco constantemente aprender novas tecnologias e 
+                            desenvolver projetos que possam fazer a diferença.
+                        </p>
+                    </div>
+
+                    <!-- Hobbies e Interesses -->
+                    <div class="hobbies">
+                        <h3> Hobbies & Interesses</h3>
+                        <ul class="hobbies-lista">
+                            <li>🎵 Música - Ouvir e tocar instrumentos</li>
+                            <li>🎮 Games - Estratégia e RPG</li>
+                            <li>💻 Programação - Projetos pessoais criativos</li>
+                            <li>📚 Leitura - Tecnologia e ficção científica</li>
+                            <li>⚽ Futebol - Praticar e assistir</li>
+                            <li>🎬 Filmes e Séries - Ficção científica e tecnologia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO FORMAÇÃO ========== -->
+    <section id="formacao" class="formacao">
+        <div class="container">
+            <h2 class="formacao-titulo">Formação</h2>
+            <div class="formacao-caixa">
+                
+                <!-- Formação Acadêmica Principal -->
+                <div class="formacao-item">
+                    <h3> Formação Acadêmica</h3>
+                    <div class="formacao-detalhes">
+                        <p class="formacao-curso"><strong>Engenharia de Software</strong></p>
+                        <p class="formacao-instituicao">UNINTER - Centro Universitário Internacional</p>
+                        <p class="formacao-periodo">2024 - 2028 (Cursando)</p>
+                        <p class="formacao-descricao">
+                            Graduação com foco em desenvolvimento de software, arquitetura de sistemas, 
+                            engenharia de requisitos e qualidade de software. Aprendendo metodologias ágeis, 
+                            padrões de projeto e boas práticas de desenvolvimento.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Cursos Complementares e Certificações -->
+                <div class="formacao-item">
+                    <h3> Cursos & Certificações</h3>
+                    <div class="cursos-lista">
+                        <div class="curso-item">
+                            <p class="curso-nome"><strong>Fundamentos da Programação Web</strong></p>
+                            <p class="curso-instituicao">UNINTER - 2024 | 80 horas</p>
+                        </div>
+                        <div class="curso-item">
+                            <p class="curso-nome"><strong>HTML5 e CSS3: Módulo 1 de 5</strong></p>
+                            <p class="curso-instituicao">Curso em Vídeo - 2024 | 40 horas</p>
+                        </div>
+                        <div class="curso-item">
+                            <p class="curso-nome"><strong>JavaScript Moderno</strong></p>
+                            <p class="curso-instituicao">Alura - 2024 | 60 horas</p>
+                        </div>
+                        <div class="curso-item">
+                            <p class="curso-nome"><strong>Git e GitHub</strong></p>
+                            <p class="curso-instituicao">Digital Innovation One - 2024 | 20 horas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Idiomas -->
+                <div class="formacao-item">
+                    <h3> Idiomas</h3>
+                    <div class="idiomas-lista">
+                        <div class="idioma-item">
+                            <p class="idioma-nome"><strong>Português</strong></p>
+                            <p class="idioma-nivel">Nativo</p>
+                        </div>
+                        <div class="idioma-item">
+                            <p class="idioma-nome"><strong>Inglês</strong></p>
+                            <p class="idioma-nivel">Intermediário (Leitura e Escrita)</p>
+                        </div>
+                        <div class="idioma-item">
+                            <p class="idioma-nome"><strong>Espanhol</strong></p>
+                            <p class="idioma-nivel">Básico (Compreensão)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SEÇÃO PORTFÓLIO ========== -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2 class="projetos-titulo">Portfólio</h2>
+            <div class="projetos-caixa">
+                
+                <!-- Projeto 1: Landing Page -->
+                <div class="projetos-card">
+                    <img src="imagens/laginpage.jpeg" alt="Projeto Landing Page Moderna - Site responsivo" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="info-projetos">Landing Page Moderna</h3>
+                        <p class="paragrafo-projetos">
+                            Site responsivo para empresa de tecnologia desenvolvido com HTML5, CSS3 e JavaScript puro. 
+                            Design moderno e totalmente adaptável para todos os dispositivos com animações suaves.
+                        </p>
+                        <div class="projetos-links">
+                            <a href="https://github.com/luizfelipefs/landing-page" class="projeto-link" target="_blank" rel="noopener">📁 Código</a>
+                            <a href="#" class="projeto-link demo-link" data-projeto="landing-page">🌐 Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 2: Sistema de Login -->
+                <div class="projetos-card">
+                    <img src="imagens/formulariolongin.jpeg" alt="Projeto Sistema de Login - Formulário responsivo" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="info-projetos">Sistema de Login</h3>
+                        <p class="paragrafo-projetos">
+                            Formulário de login responsivo com validação em JavaScript. Inclui recuperação de senha, 
+                            validação de campos em tempo real e feedback visual para o usuário.
+                        </p>
+                        <div class="projetos-links">
+                            <a href="https://github.com/luizfelipefs/sistema-login" class="projeto-link" target="_blank" rel="noopener">📁 Código</a>
+                            <a href="#" class="projeto-link demo-link" data-projeto="sistema-login">🌐 Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projeto 3: Loja Virtual -->
+                <div class="projetos-card">
+                    <img src="imagens/ecomerce.jpeg" alt="Projeto Loja Virtual E-commerce - Carrinho de compras" class="projetos-imagem">
+                    <div class="caixa-textos-projetos">
+                        <h3 class="info-projetos">Loja Virtual</h3>
+                        <p class="paragrafo-projetos">
+                            E-commerce básico com carrinho de compras funcional, cálculo de frete e checkout. 
+                            Desenvolvido com JavaScript vanilla e localStorage para persistência de dados.
+                        </p>
+                        <div class="projetos-links">
+                            <a href="https://github.com/luizfelipefs/ecommerce" class="projeto-link" target="_blank" rel="noopener">📁 Código</a>
+                            <a href="#" class="projeto-link demo-link" data-projeto="ecommerce">🌐 Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+    </section>
+
+    <!-- ========== SEÇÃO CONTATO ========== -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="contato-titulo">Contato</h2>
+            <div class="contato-conteudo">
+                <!-- Informações de Contato -->
+                <div class="contato-info">
+                    <h3>Vamos conversar?</h3>
+                    <p>Estou sempre aberto a novas oportunidades, projetos interessantes e conversas sobre tecnologia.</p>
+                    <div class="contato-detalhes">
+                        <p>📧 <strong>Email:</strong> felipefssouza88@gmail.com</p>
+                        <p>📍 <strong>Localização:</strong> Uberlândia, MG</p>
+                        <p>💼 <strong>Disponibilidade:</strong> Freelance & Estágio</p>
+                        <p>🎓 <strong>Status:</strong> Estudante de Engenharia de Software</p>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <form class="formulario-contato" id="formulario" novalidate>
+                    <div class="grupo-form">
+                        <label for="nome" class="form-label">Nome Completo *</label>
+                        <input type="text" placeholder="Seu nome completo" class="campo-form" id="nome" required>
+                        <span class="mensagem-erro" id="erro-nome"></span>
+                    </div>
+                    
+                    <div class="grupo-form">
+                        <label for="email" class="form-label">E-mail *</label>
+                        <input type="email" placeholder="seu@email.com" class="campo-form" id="email" required>
+                        <span class="mensagem-erro" id="erro-email"></span>
+                    </div>
+                    
+                    <div class="grupo-form">
+                        <label for="mensagem" class="form-label">Mensagem *</label>
+                        <textarea class="campo-form" placeholder="Digite sua mensagem..." rows="6" id="mensagem" required></textarea>
+                        <span class="mensagem-erro" id="erro-mensagem"></span>
+                    </div>
+                    
+                    <div class="grupo-form">
+                        <button type="submit" class="botao-form" id="botao-enviar">
+                            <span class="texto-botao">Enviar Mensagem</span>
+                            </div>
+                        </button>
+                    </div>
+                </form>
+            </div>
+            
+            <!-- Mensagem de Confirmação -->
+            <div id="mensagem-confirmacao" class="mensagem-confirmacao">
+                <p>✅ Mensagem enviada com sucesso! Entrarei em contato em breve.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
